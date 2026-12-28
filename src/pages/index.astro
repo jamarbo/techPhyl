@@ -1,0 +1,37 @@
+﻿---
+import BaseHead from "../components/BaseHead.astro";
+import Footer from "../components/Footer.astro";
+import Header from "../components/Header.astro";
+import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+	</head>
+	<body>
+		<Header />
+		<main>
+			<h1>Bienvenido a Filosofía e IA</h1>
+			<p>
+				Este es un espacio dedicado a la reflexión sobre cómo la tecnología, especialmente la Inteligencia Artificial, está moldeando nuestro presente y futuro.
+			</p>
+			<p>
+				Aquí exploraremos seis pilares fundamentales:
+			</p>
+			<ul>
+				<li><strong>Antropología y Ontología:</strong> El Contorno de lo Humano.</li>
+				<li><strong>Epistemología:</strong> Del Silicio al Pensamiento.</li>
+				<li><strong>Ética y Axiología:</strong> La Moral de los Algoritmos.</li>
+				<li><strong>Estética y Creatividad:</strong> La Musa Sintética.</li>
+				<li><strong>Agencia, Voluntad y Libre Albedrío:</strong> Arquitecturas de Decisión.</li>
+				<li><strong>Sociopolítica y el Post-Humanismo:</strong> El Futuro Colectivo.</li>
+			</ul>
+			<p>
+				Explora nuestros ensayos y únete al debate sobre lo que significa ser humano en la era de los algoritmos.
+			</p>
+		</main>
+		<Footer />
+	</body>
+</html>
